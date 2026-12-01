@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:38:27.557Z",
+  "generatedAt": "2026-12-01T22:45:51.845Z",
   "source": "github.com REST v3 + registry.npmjs.org",
   "user": {
     "login": "MrCipherSmith",
@@ -22,24 +22,24 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-07-06T08:41:09Z",
-      "pushedAt": "2026-11-30T13:05:12Z",
+      "pushedAt": "2026-12-01T22:15:57Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/keryx",
-      "sizeKb": 112135,
-      "commits": 4593,
+      "sizeKb": 114064,
+      "commits": 4607,
       "releases": 357,
       "version": {
         "value": "0.4.64",
         "source": "npm"
       },
       "languages": {
-        "TypeScript": 60783636,
+        "TypeScript": 61035900,
+        "Rust": 765754,
         "HTML": 758163,
-        "Rust": 695379,
-        "CSS": 261741,
+        "CSS": 264224,
         "Shell": 174689,
-        "Python": 127112,
-        "JavaScript": 67815,
+        "Python": 131774,
+        "JavaScript": 75254,
         "Dockerfile": 1743
       }
     },
@@ -213,14 +213,14 @@
         "typescript"
       ],
       "createdAt": "2026-09-09T05:47:08Z",
-      "pushedAt": "2026-11-30T05:16:24Z",
+      "pushedAt": "2026-12-01T22:05:02Z",
       "homepage": "https://www.npmjs.com/package/@mrciphersmith/roomyx",
       "url": "https://github.com/MrCipherSmith/roomyx",
       "sizeKb": 5387,
-      "commits": 171,
-      "releases": 29,
+      "commits": 173,
+      "releases": 30,
       "version": {
-        "value": "0.12.2",
+        "value": "0.12.3",
         "source": "npm"
       },
       "languages": {
@@ -414,27 +414,27 @@
     {
       "name": "@mrciphersmith/roomyx",
       "description": "MCP server + terminal UI for startup-room: live room status, chat, per-agent modal, an installable room registry, and skill-sync.",
-      "latest": "0.12.2",
-      "versions": 29,
+      "latest": "0.12.3",
+      "versions": 30,
       "firstPublish": "2026-09-09T07:42:07.541Z",
-      "lastPublish": "2026-09-12T19:39:15.410Z"
+      "lastPublish": "2026-12-01T22:08:04.289Z"
     }
   ],
   "totals": {
     "ownRepos": 11,
     "forks": 4,
-    "commits": 5926,
-    "releases": 445,
+    "commits": 5942,
+    "releases": 446,
     "stars": 6,
-    "npmVersions": 335,
+    "npmVersions": 336,
     "languages": {
-      "TypeScript": 68895655,
+      "TypeScript": 69147919,
+      "Rust": 765754,
       "HTML": 13579413,
-      "Rust": 695379,
-      "CSS": 431645,
+      "CSS": 434128,
       "Shell": 378871,
-      "Python": 139855,
-      "JavaScript": 710241,
+      "Python": 144517,
+      "JavaScript": 717680,
       "Dockerfile": 16629,
       "Go": 601645,
       "Ruby": 1610,
