@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:55:52.157Z",
+  "generatedAt": "2026-12-04T05:18:59.316Z",
   "source": "github.com REST v3 + registry.npmjs.org",
   "user": {
     "login": "MrCipherSmith",
@@ -22,23 +22,23 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-07-06T08:41:09Z",
-      "pushedAt": "2026-12-02T23:33:17Z",
+      "pushedAt": "2026-12-03T20:47:39Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/keryx",
-      "sizeKb": 113052,
-      "commits": 4614,
-      "releases": 362,
+      "sizeKb": 113977,
+      "commits": 4619,
+      "releases": 366,
       "version": {
-        "value": "0.4.66",
+        "value": "0.4.68",
         "source": "npm"
       },
       "languages": {
-        "TypeScript": 61186468,
-        "Rust": 790024,
+        "TypeScript": 61286562,
+        "Rust": 859131,
         "HTML": 758163,
-        "CSS": 265413,
-        "Shell": 174689,
-        "Python": 131774,
+        "CSS": 266731,
+        "Shell": 178071,
+        "Python": 134481,
         "JavaScript": 75254,
         "Dockerfile": 1743
       }
@@ -406,10 +406,10 @@
     {
       "name": "@mrciphersmith/keryx",
       "description": "Version-controlled project context for AI coding agents: code graph, architecture wiki, project memory, relevant tests, quality signals, and task flows.",
-      "latest": "0.4.66",
-      "versions": 308,
+      "latest": "0.4.68",
+      "versions": 310,
       "firstPublish": "2026-08-04T17:27:25.349Z",
-      "lastPublish": "2026-12-03T00:47:43.243Z"
+      "lastPublish": "2026-12-03T21:20:20.798Z"
     },
     {
       "name": "@mrciphersmith/roomyx",
@@ -423,17 +423,17 @@
   "totals": {
     "ownRepos": 11,
     "forks": 4,
-    "commits": 5957,
-    "releases": 454,
+    "commits": 5962,
+    "releases": 458,
     "stars": 6,
-    "npmVersions": 341,
+    "npmVersions": 343,
     "languages": {
-      "TypeScript": 69323838,
-      "Rust": 790024,
+      "TypeScript": 69423932,
+      "Rust": 859131,
       "HTML": 13579413,
-      "CSS": 435317,
-      "Shell": 378871,
-      "Python": 144517,
+      "CSS": 436635,
+      "Shell": 382253,
+      "Python": 147224,
       "JavaScript": 717680,
       "Dockerfile": 16629,
       "Go": 601645,
