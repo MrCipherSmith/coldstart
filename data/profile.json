@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:37:09.338Z",
+  "generatedAt": "2026-12-09T17:59:16.725Z",
   "source": "github.com REST v3 + registry.npmjs.org",
   "user": {
     "login": "MrCipherSmith",
@@ -22,21 +22,21 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-07-06T08:41:09Z",
-      "pushedAt": "2026-12-08T14:15:00Z",
+      "pushedAt": "2026-12-09T14:22:22Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/keryx",
-      "sizeKb": 121916,
-      "commits": 4721,
-      "releases": 370,
+      "sizeKb": 123006,
+      "commits": 4776,
+      "releases": 372,
       "version": {
-        "value": "0.4.70",
+        "value": "0.4.71",
         "source": "npm"
       },
       "languages": {
-        "TypeScript": 62128644,
+        "TypeScript": 62249878,
         "Rust": 883889,
         "HTML": 758163,
-        "CSS": 269290,
+        "CSS": 270727,
         "Shell": 178071,
         "Python": 134481,
         "JavaScript": 75254,
@@ -406,10 +406,10 @@
     {
       "name": "@mrciphersmith/keryx",
       "description": "Version-controlled project context for AI coding agents: code graph, architecture wiki, project memory, relevant tests, quality signals, and task flows.",
-      "latest": "0.4.70",
-      "versions": 312,
+      "latest": "0.4.71",
+      "versions": 313,
       "firstPublish": "2026-08-04T17:27:25.349Z",
-      "lastPublish": "2026-12-08T14:47:56.339Z"
+      "lastPublish": "2026-12-09T12:19:44.876Z"
     },
     {
       "name": "@mrciphersmith/roomyx",
@@ -423,15 +423,15 @@
   "totals": {
     "ownRepos": 11,
     "forks": 4,
-    "commits": 6064,
-    "releases": 462,
+    "commits": 6119,
+    "releases": 464,
     "stars": 6,
-    "npmVersions": 345,
+    "npmVersions": 346,
     "languages": {
-      "TypeScript": 70266014,
+      "TypeScript": 70387248,
       "Rust": 883889,
       "HTML": 13579413,
-      "CSS": 439194,
+      "CSS": 440631,
       "Shell": 382253,
       "Python": 147224,
       "JavaScript": 717680,
