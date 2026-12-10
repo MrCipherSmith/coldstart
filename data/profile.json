@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:59:16.725Z",
+  "generatedAt": "2026-12-10T19:48:39.180Z",
   "source": "github.com REST v3 + registry.npmjs.org",
   "user": {
     "login": "MrCipherSmith",
@@ -22,21 +22,21 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-07-06T08:41:09Z",
-      "pushedAt": "2026-12-09T14:22:22Z",
+      "pushedAt": "2026-12-10T18:35:45Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/keryx",
-      "sizeKb": 123006,
-      "commits": 4776,
-      "releases": 372,
+      "sizeKb": 125354,
+      "commits": 4819,
+      "releases": 378,
       "version": {
-        "value": "0.4.71",
+        "value": "0.4.74",
         "source": "npm"
       },
       "languages": {
-        "TypeScript": 62249878,
-        "Rust": 883889,
+        "TypeScript": 62337468,
+        "Rust": 902740,
         "HTML": 758163,
-        "CSS": 270727,
+        "CSS": 271369,
         "Shell": 178071,
         "Python": 134481,
         "JavaScript": 75254,
@@ -406,10 +406,10 @@
     {
       "name": "@mrciphersmith/keryx",
       "description": "Version-controlled project context for AI coding agents: code graph, architecture wiki, project memory, relevant tests, quality signals, and task flows.",
-      "latest": "0.4.71",
-      "versions": 313,
+      "latest": "0.4.74",
+      "versions": 316,
       "firstPublish": "2026-08-04T17:27:25.349Z",
-      "lastPublish": "2026-12-09T12:19:44.876Z"
+      "lastPublish": "2026-12-10T12:51:54.790Z"
     },
     {
       "name": "@mrciphersmith/roomyx",
@@ -423,15 +423,15 @@
   "totals": {
     "ownRepos": 11,
     "forks": 4,
-    "commits": 6119,
-    "releases": 464,
+    "commits": 6162,
+    "releases": 470,
     "stars": 6,
-    "npmVersions": 346,
+    "npmVersions": 349,
     "languages": {
-      "TypeScript": 70387248,
-      "Rust": 883889,
+      "TypeScript": 70474838,
+      "Rust": 902740,
       "HTML": 13579413,
-      "CSS": 440631,
+      "CSS": 441273,
       "Shell": 382253,
       "Python": 147224,
       "JavaScript": 717680,
