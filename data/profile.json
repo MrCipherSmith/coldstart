@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:59:25.238Z",
+  "generatedAt": "2026-12-12T19:45:32.843Z",
   "source": "github.com REST v3 + registry.npmjs.org",
   "user": {
     "login": "MrCipherSmith",
@@ -22,19 +22,19 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-07-06T08:41:09Z",
-      "pushedAt": "2026-12-11T20:57:23Z",
+      "pushedAt": "2026-12-12T19:37:52Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/keryx",
-      "sizeKb": 127013,
-      "commits": 5121,
-      "releases": 388,
+      "sizeKb": 128155,
+      "commits": 5137,
+      "releases": 390,
       "version": {
-        "value": "0.5.0",
+        "value": "0.5.2",
         "source": "npm"
       },
       "languages": {
-        "TypeScript": 66144501,
-        "Rust": 911847,
+        "TypeScript": 66163748,
+        "Rust": 917988,
         "HTML": 758344,
         "CSS": 287054,
         "JavaScript": 208489,
@@ -406,10 +406,10 @@
     {
       "name": "@mrciphersmith/keryx",
       "description": "Version-controlled project context for AI coding agents: code graph, architecture wiki, project memory, relevant tests, quality signals, and task flows.",
-      "latest": "0.5.0",
-      "versions": 319,
+      "latest": "0.5.2",
+      "versions": 321,
       "firstPublish": "2026-08-04T17:27:25.349Z",
-      "lastPublish": "2026-12-11T15:08:22.329Z"
+      "lastPublish": "2026-12-12T17:10:40.848Z"
     },
     {
       "name": "@mrciphersmith/roomyx",
@@ -423,13 +423,13 @@
   "totals": {
     "ownRepos": 11,
     "forks": 4,
-    "commits": 6464,
-    "releases": 480,
+    "commits": 6480,
+    "releases": 482,
     "stars": 6,
-    "npmVersions": 352,
+    "npmVersions": 354,
     "languages": {
-      "TypeScript": 74281871,
-      "Rust": 911847,
+      "TypeScript": 74301118,
+      "Rust": 917988,
       "HTML": 13579594,
       "CSS": 456958,
       "JavaScript": 850915,
