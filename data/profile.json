@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:11:38.514Z",
+  "generatedAt": "2026-12-14T21:02:24.112Z",
   "source": "github.com REST v3 + registry.npmjs.org",
   "user": {
     "login": "MrCipherSmith",
@@ -22,22 +22,22 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-07-06T08:41:09Z",
-      "pushedAt": "2026-12-13T18:54:09Z",
+      "pushedAt": "2026-12-14T20:59:57Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/keryx",
-      "sizeKb": 122350,
-      "commits": 5218,
-      "releases": 393,
+      "sizeKb": 122673,
+      "commits": 5271,
+      "releases": 401,
       "version": {
-        "value": "0.5.3",
+        "value": "0.5.8",
         "source": "npm"
       },
       "languages": {
-        "TypeScript": 66539715,
-        "Rust": 958030,
+        "TypeScript": 66959204,
+        "Rust": 1050929,
         "HTML": 758344,
-        "CSS": 293825,
-        "JavaScript": 208489,
+        "CSS": 300941,
+        "JavaScript": 214890,
         "Shell": 178071,
         "Python": 134481,
         "Dockerfile": 1743
@@ -97,10 +97,10 @@
         "typescript"
       ],
       "createdAt": "2026-04-03T21:54:01Z",
-      "pushedAt": "2026-10-20T10:28:50Z",
+      "pushedAt": "2026-12-14T16:20:48Z",
       "homepage": "https://helyx.mrciphersmith.com",
       "url": "https://github.com/MrCipherSmith/helyx",
-      "sizeKb": 10055,
+      "sizeKb": 10062,
       "commits": 803,
       "releases": 40,
       "version": {
@@ -406,10 +406,10 @@
     {
       "name": "@mrciphersmith/keryx",
       "description": "Version-controlled project context for AI coding agents: code graph, architecture wiki, project memory, relevant tests, quality signals, and task flows.",
-      "latest": "0.5.3",
-      "versions": 322,
+      "latest": "0.5.8",
+      "versions": 325,
       "firstPublish": "2026-08-04T17:27:25.349Z",
-      "lastPublish": "2026-12-13T09:56:32.018Z"
+      "lastPublish": "2026-12-14T16:58:28.991Z"
     },
     {
       "name": "@mrciphersmith/roomyx",
@@ -423,16 +423,16 @@
   "totals": {
     "ownRepos": 11,
     "forks": 4,
-    "commits": 6561,
-    "releases": 485,
+    "commits": 6614,
+    "releases": 493,
     "stars": 6,
-    "npmVersions": 355,
+    "npmVersions": 358,
     "languages": {
-      "TypeScript": 74677085,
-      "Rust": 958030,
+      "TypeScript": 75096574,
+      "Rust": 1050929,
       "HTML": 13579594,
-      "CSS": 463729,
-      "JavaScript": 850915,
+      "CSS": 470845,
+      "JavaScript": 857316,
       "Shell": 382253,
       "Python": 147224,
       "Dockerfile": 16629,
