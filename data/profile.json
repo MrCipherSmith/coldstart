@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:27:27.164Z",
+  "generatedAt": "2026-12-17T11:01:18.453Z",
   "source": "github.com REST v3 + registry.npmjs.org",
   "user": {
     "login": "MrCipherSmith",
@@ -22,24 +22,24 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-07-06T08:41:09Z",
-      "pushedAt": "2026-12-16T15:02:53Z",
+      "pushedAt": "2026-12-17T10:01:35Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/keryx",
-      "sizeKb": 129307,
-      "commits": 5408,
-      "releases": 404,
+      "sizeKb": 135289,
+      "commits": 5705,
+      "releases": 408,
       "version": {
-        "value": "0.5.9",
+        "value": "0.6.1",
         "source": "npm"
       },
       "languages": {
-        "TypeScript": 68500619,
-        "Rust": 1188163,
+        "TypeScript": 69800138,
+        "Rust": 1447096,
         "HTML": 758344,
-        "CSS": 305741,
+        "CSS": 309288,
         "JavaScript": 214890,
         "Shell": 208645,
-        "Python": 135794,
+        "Python": 135825,
         "Dockerfile": 1743
       }
     },
@@ -156,11 +156,11 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-09-07T06:59:09Z",
-      "pushedAt": "2026-09-27T11:39:28Z",
+      "pushedAt": "2026-12-17T09:29:16Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/echolet",
-      "sizeKb": 22656,
-      "commits": 96,
+      "sizeKb": 22757,
+      "commits": 107,
       "releases": 2,
       "version": {
         "value": "0.1.1",
@@ -168,11 +168,11 @@
       },
       "languages": {
         "HTML": 12303805,
-        "TypeScript": 1819292,
+        "TypeScript": 1922240,
         "Go": 601645,
         "Shell": 157463,
         "CSS": 86359,
-        "JavaScript": 17542,
+        "JavaScript": 19644,
         "Dockerfile": 5518
       }
     },
@@ -406,10 +406,10 @@
     {
       "name": "@mrciphersmith/keryx",
       "description": "Version-controlled project context for AI coding agents: code graph, architecture wiki, project memory, relevant tests, quality signals, and task flows.",
-      "latest": "0.5.9",
-      "versions": 326,
+      "latest": "0.6.1",
+      "versions": 328,
       "firstPublish": "2026-08-04T17:27:25.349Z",
-      "lastPublish": "2026-12-15T18:09:39.481Z"
+      "lastPublish": "2026-12-16T22:45:00.892Z"
     },
     {
       "name": "@mrciphersmith/roomyx",
@@ -423,18 +423,18 @@
   "totals": {
     "ownRepos": 11,
     "forks": 4,
-    "commits": 6751,
-    "releases": 496,
+    "commits": 7059,
+    "releases": 500,
     "stars": 6,
-    "npmVersions": 359,
+    "npmVersions": 361,
     "languages": {
-      "TypeScript": 76637989,
-      "Rust": 1188163,
+      "TypeScript": 78040456,
+      "Rust": 1447096,
       "HTML": 13579594,
-      "CSS": 475645,
-      "JavaScript": 857316,
+      "CSS": 479192,
+      "JavaScript": 859418,
       "Shell": 412827,
-      "Python": 148537,
+      "Python": 148568,
       "Dockerfile": 16629,
       "Go": 601645,
       "Ruby": 1610,
