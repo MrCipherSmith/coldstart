@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:37:37.482Z",
+  "generatedAt": "2026-12-19T10:07:25.324Z",
   "source": "github.com REST v3 + registry.npmjs.org",
   "user": {
     "login": "MrCipherSmith",
@@ -22,21 +22,21 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-07-06T08:41:09Z",
-      "pushedAt": "2026-12-18T10:26:36Z",
+      "pushedAt": "2026-12-19T09:37:27Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/keryx",
-      "sizeKb": 132957,
-      "commits": 5759,
-      "releases": 416,
+      "sizeKb": 139521,
+      "commits": 5821,
+      "releases": 420,
       "version": {
-        "value": "0.6.4",
+        "value": "0.6.7",
         "source": "npm"
       },
       "languages": {
-        "TypeScript": 70050907,
-        "Rust": 1460604,
+        "TypeScript": 70721839,
+        "Rust": 1479508,
         "HTML": 758344,
-        "CSS": 309496,
+        "CSS": 312253,
         "JavaScript": 214890,
         "Shell": 208645,
         "Python": 135825,
@@ -406,10 +406,10 @@
     {
       "name": "@mrciphersmith/keryx",
       "description": "Version-controlled project context for AI coding agents: code graph, architecture wiki, project memory, relevant tests, quality signals, and task flows.",
-      "latest": "0.6.4",
-      "versions": 331,
+      "latest": "0.6.7",
+      "versions": 334,
       "firstPublish": "2026-08-04T17:27:25.349Z",
-      "lastPublish": "2026-12-18T06:29:25.302Z"
+      "lastPublish": "2026-12-18T19:46:18.636Z"
     },
     {
       "name": "@mrciphersmith/roomyx",
@@ -423,15 +423,15 @@
   "totals": {
     "ownRepos": 11,
     "forks": 4,
-    "commits": 7114,
-    "releases": 508,
+    "commits": 7176,
+    "releases": 512,
     "stars": 6,
-    "npmVersions": 364,
+    "npmVersions": 367,
     "languages": {
-      "TypeScript": 78291225,
-      "Rust": 1460604,
+      "TypeScript": 78962157,
+      "Rust": 1479508,
       "HTML": 13579594,
-      "CSS": 479400,
+      "CSS": 482157,
       "JavaScript": 859418,
       "Shell": 412827,
       "Python": 148568,
