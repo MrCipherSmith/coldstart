@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:43:00.607Z",
+  "generatedAt": "2026-12-30T11:58:01.816Z",
   "source": "github.com REST v3 + registry.npmjs.org",
   "user": {
     "login": "MrCipherSmith",
@@ -22,15 +22,15 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-12-24T07:37:20Z",
-      "pushedAt": "2026-12-29T12:30:58Z",
+      "pushedAt": "2026-12-29T13:09:18Z",
       "homepage": "https://game.mrciphersmith.com",
       "url": "https://github.com/MrCipherSmith/oruvel",
-      "sizeKb": 119298,
-      "commits": 303,
+      "sizeKb": 119344,
+      "commits": 306,
       "releases": 0,
       "version": null,
       "languages": {
-        "TypeScript": 10853248,
+        "TypeScript": 10930854,
         "CSS": 308150,
         "HTML": 41965,
         "JavaScript": 6139,
@@ -47,21 +47,21 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-07-06T08:41:09Z",
-      "pushedAt": "2026-12-29T12:20:03Z",
+      "pushedAt": "2026-12-30T11:50:58Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/keryx",
-      "sizeKb": 146246,
-      "commits": 7125,
-      "releases": 441,
+      "sizeKb": 151601,
+      "commits": 7196,
+      "releases": 443,
       "version": {
-        "value": "1.0.5",
+        "value": "1.0.6",
         "source": "npm"
       },
       "languages": {
-        "TypeScript": 75939101,
-        "Rust": 1852781,
+        "TypeScript": 76553109,
+        "Rust": 1859432,
         "HTML": 758344,
-        "CSS": 330066,
+        "CSS": 340593,
         "JavaScript": 291934,
         "Shell": 210637,
         "Python": 134644,
@@ -122,22 +122,22 @@
         "typescript"
       ],
       "createdAt": "2026-04-03T21:54:01Z",
-      "pushedAt": "2026-12-21T16:24:09Z",
+      "pushedAt": "2026-12-30T11:54:07Z",
       "homepage": "https://helyx.mrciphersmith.com",
       "url": "https://github.com/MrCipherSmith/helyx",
-      "sizeKb": 10168,
-      "commits": 805,
-      "releases": 40,
+      "sizeKb": 11698,
+      "commits": 845,
+      "releases": 41,
       "version": {
-        "value": "1.59.1",
+        "value": "1.60.0",
         "source": "release"
       },
       "languages": {
-        "TypeScript": 3697449,
+        "TypeScript": 3887999,
         "HTML": 41062,
-        "Shell": 27644,
+        "Shell": 34505,
+        "Dockerfile": 4553,
         "JavaScript": 3488,
-        "Dockerfile": 3207,
         "CSS": 2942
       }
     },
@@ -151,19 +151,19 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-09-12T07:47:31Z",
-      "pushedAt": "2026-12-29T12:39:06Z",
+      "pushedAt": "2026-12-29T12:43:32Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/olimpyx",
-      "sizeKb": 9856,
-      "commits": 119,
+      "sizeKb": 9870,
+      "commits": 122,
       "releases": 7,
       "version": {
         "value": "0.6.1",
         "source": "release"
       },
       "languages": {
-        "TypeScript": 1261509,
-        "JavaScript": 572076,
+        "TypeScript": 1280957,
+        "JavaScript": 572287,
         "HTML": 108004,
         "CSS": 77194,
         "Shell": 3983,
@@ -181,24 +181,24 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-09-07T06:59:09Z",
-      "pushedAt": "2026-12-17T19:53:51Z",
+      "pushedAt": "2026-12-30T07:59:39Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/echolet",
-      "sizeKb": 22787,
-      "commits": 108,
-      "releases": 2,
+      "sizeKb": 23022,
+      "commits": 116,
+      "releases": 3,
       "version": {
-        "value": "0.1.1",
+        "value": "0.1.2",
         "source": "release"
       },
       "languages": {
         "HTML": 12303805,
-        "TypeScript": 1922240,
-        "Go": 601645,
-        "Shell": 157463,
+        "TypeScript": 1952977,
+        "Go": 618140,
+        "Shell": 158491,
         "CSS": 86359,
         "JavaScript": 19644,
-        "Dockerfile": 5518
+        "Dockerfile": 6694
       }
     },
     {
@@ -431,10 +431,10 @@
     {
       "name": "@mrciphersmith/keryx",
       "description": "Version-controlled project context for AI coding agents: code graph, architecture wiki, project memory, relevant tests, quality signals, and task flows.",
-      "latest": "1.0.5",
-      "versions": 344,
+      "latest": "1.0.6",
+      "versions": 345,
       "firstPublish": "2026-08-04T17:27:25.349Z",
-      "lastPublish": "2026-12-29T09:45:32.828Z"
+      "lastPublish": "2026-12-29T14:34:31.706Z"
     },
     {
       "name": "@mrciphersmith/roomyx",
@@ -448,20 +448,20 @@
   "totals": {
     "ownRepos": 12,
     "forks": 4,
-    "commits": 8785,
-    "releases": 533,
+    "commits": 8910,
+    "releases": 537,
     "stars": 5,
-    "npmVersions": 377,
+    "npmVersions": 378,
     "languages": {
-      "TypeScript": 95034809,
-      "CSS": 808120,
+      "TypeScript": 95967158,
+      "CSS": 818647,
       "HTML": 13621559,
-      "JavaScript": 942601,
-      "Shell": 417241,
-      "Rust": 1852781,
+      "JavaScript": 942812,
+      "Shell": 425130,
+      "Rust": 1859432,
       "Python": 147387,
-      "Dockerfile": 16629,
-      "Go": 601645,
+      "Dockerfile": 19151,
+      "Go": 618140,
       "Ruby": 1610,
       "Makefile": 7707
     }
