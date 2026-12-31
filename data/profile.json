@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:58:01.816Z",
+  "generatedAt": "2026-12-31T12:26:30.225Z",
   "source": "github.com REST v3 + registry.npmjs.org",
   "user": {
     "login": "MrCipherSmith",
@@ -9,7 +9,7 @@
     "url": "https://github.com/MrCipherSmith",
     "createdAt": "2025-02-23T22:31:06Z",
     "publicRepos": 17,
-    "followers": 1
+    "followers": 0
   },
   "repos": [
     {
@@ -22,15 +22,15 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-12-24T07:37:20Z",
-      "pushedAt": "2026-12-29T13:09:18Z",
+      "pushedAt": "2026-12-30T14:05:24Z",
       "homepage": "https://game.mrciphersmith.com",
       "url": "https://github.com/MrCipherSmith/oruvel",
-      "sizeKb": 119344,
-      "commits": 306,
+      "sizeKb": 119352,
+      "commits": 310,
       "releases": 0,
       "version": null,
       "languages": {
-        "TypeScript": 10930854,
+        "TypeScript": 10934166,
         "CSS": 308150,
         "HTML": 41965,
         "JavaScript": 6139,
@@ -47,21 +47,21 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-07-06T08:41:09Z",
-      "pushedAt": "2026-12-30T11:50:58Z",
+      "pushedAt": "2026-12-31T11:54:11Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/keryx",
-      "sizeKb": 151601,
-      "commits": 7196,
-      "releases": 443,
+      "sizeKb": 158558,
+      "commits": 7225,
+      "releases": 447,
       "version": {
-        "value": "1.0.6",
+        "value": "1.2.0",
         "source": "npm"
       },
       "languages": {
-        "TypeScript": 76553109,
-        "Rust": 1859432,
+        "TypeScript": 76726423,
+        "Rust": 1860089,
         "HTML": 758344,
-        "CSS": 340593,
+        "CSS": 340963,
         "JavaScript": 291934,
         "Shell": 210637,
         "Python": 134644,
@@ -122,20 +122,20 @@
         "typescript"
       ],
       "createdAt": "2026-04-03T21:54:01Z",
-      "pushedAt": "2026-12-30T11:54:07Z",
+      "pushedAt": "2026-12-30T13:03:23Z",
       "homepage": "https://helyx.mrciphersmith.com",
       "url": "https://github.com/MrCipherSmith/helyx",
-      "sizeKb": 11698,
-      "commits": 845,
+      "sizeKb": 12511,
+      "commits": 854,
       "releases": 41,
       "version": {
         "value": "1.60.0",
         "source": "release"
       },
       "languages": {
-        "TypeScript": 3887999,
+        "TypeScript": 3949625,
         "HTML": 41062,
-        "Shell": 34505,
+        "Shell": 36289,
         "Dockerfile": 4553,
         "JavaScript": 3488,
         "CSS": 2942
@@ -431,10 +431,10 @@
     {
       "name": "@mrciphersmith/keryx",
       "description": "Version-controlled project context for AI coding agents: code graph, architecture wiki, project memory, relevant tests, quality signals, and task flows.",
-      "latest": "1.0.6",
-      "versions": 345,
+      "latest": "1.2.0",
+      "versions": 347,
       "firstPublish": "2026-08-04T17:27:25.349Z",
-      "lastPublish": "2026-12-29T14:34:31.706Z"
+      "lastPublish": "2026-12-31T07:39:24.842Z"
     },
     {
       "name": "@mrciphersmith/roomyx",
@@ -448,17 +448,17 @@
   "totals": {
     "ownRepos": 12,
     "forks": 4,
-    "commits": 8910,
-    "releases": 537,
+    "commits": 8952,
+    "releases": 541,
     "stars": 5,
-    "npmVersions": 378,
+    "npmVersions": 380,
     "languages": {
-      "TypeScript": 95967158,
-      "CSS": 818647,
+      "TypeScript": 96205410,
+      "CSS": 819017,
       "HTML": 13621559,
       "JavaScript": 942812,
-      "Shell": 425130,
-      "Rust": 1859432,
+      "Shell": 426914,
+      "Rust": 1860089,
       "Python": 147387,
       "Dockerfile": 19151,
       "Go": 618140,
