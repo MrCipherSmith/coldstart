@@ -1,8 +1,8 @@
 {
-  "shotAt": "2026-12-31T12:28:29.937Z",
+  "shotAt": "2027-01-01T12:56:56.251Z",
   "source": "keryx dashboard build",
   "health": 91,
-  "findings": 1523,
+  "findings": 1522,
   "graphFiles": 5981,
   "wikiPages": 40,
   "memoryEntries": 39,
