@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:54:41.614Z",
+  "generatedAt": "2027-01-02T11:34:50.725Z",
   "source": "github.com REST v3 + registry.npmjs.org",
   "user": {
     "login": "MrCipherSmith",
@@ -13,31 +13,6 @@
   },
   "repos": [
     {
-      "name": "oruvel",
-      "description": "Silt and Sun (Ил и Солнце): an original 3D city-building game for the browser, set on an invented river",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "isFork": false,
-      "archived": false,
-      "topics": [],
-      "createdAt": "2026-12-24T07:37:20Z",
-      "pushedAt": "2026-12-30T14:05:24Z",
-      "homepage": "https://game.mrciphersmith.com",
-      "url": "https://github.com/MrCipherSmith/oruvel",
-      "sizeKb": 119352,
-      "commits": 310,
-      "releases": 0,
-      "version": null,
-      "languages": {
-        "TypeScript": 10934166,
-        "CSS": 308150,
-        "HTML": 41965,
-        "JavaScript": 6139,
-        "Shell": 2421
-      }
-    },
-    {
       "name": "keryx",
       "description": "CLI-first metaproject toolkit — a versioned .metaproject/ workspace giving AI agents and developers one shared, structured project context.",
       "language": "TypeScript",
@@ -47,18 +22,18 @@
       "archived": false,
       "topics": [],
       "createdAt": "2026-07-06T08:41:09Z",
-      "pushedAt": "2027-01-01T09:55:22Z",
+      "pushedAt": "2027-01-02T11:09:32Z",
       "homepage": null,
       "url": "https://github.com/MrCipherSmith/keryx",
-      "sizeKb": 161351,
-      "commits": 7236,
+      "sizeKb": 154731,
+      "commits": 7247,
       "releases": 449,
       "version": {
         "value": "1.3.0",
         "source": "npm"
       },
       "languages": {
-        "TypeScript": 76746307,
+        "TypeScript": 76755276,
         "Rust": 1860089,
         "HTML": 758344,
         "CSS": 340963,
@@ -66,6 +41,31 @@
         "Shell": 210637,
         "Python": 134644,
         "Dockerfile": 1743
+      }
+    },
+    {
+      "name": "oruvel",
+      "description": "Silt and Sun (Ил и Солнце): an original 3D city-building game for the browser, set on an invented river",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "archived": false,
+      "topics": [],
+      "createdAt": "2026-12-24T07:37:20Z",
+      "pushedAt": "2027-01-02T06:28:58Z",
+      "homepage": "https://game.mrciphersmith.com",
+      "url": "https://github.com/MrCipherSmith/oruvel",
+      "sizeKb": 114151,
+      "commits": 314,
+      "releases": 0,
+      "version": null,
+      "languages": {
+        "TypeScript": 10995631,
+        "CSS": 308150,
+        "HTML": 41965,
+        "JavaScript": 6139,
+        "Shell": 2421
       }
     },
     {
@@ -448,17 +448,17 @@
   "totals": {
     "ownRepos": 12,
     "forks": 4,
-    "commits": 8963,
+    "commits": 8978,
     "releases": 543,
     "stars": 5,
     "npmVersions": 381,
     "languages": {
-      "TypeScript": 96225294,
-      "CSS": 819017,
+      "TypeScript": 96295728,
+      "Rust": 1860089,
       "HTML": 13621559,
+      "CSS": 819017,
       "JavaScript": 942812,
       "Shell": 426914,
-      "Rust": 1860089,
       "Python": 147387,
       "Dockerfile": 19151,
       "Go": 618140,
